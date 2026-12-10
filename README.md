@@ -11,7 +11,7 @@ The customer menu is at `/`. The menu manager is at `/admin`.
 
 ## Deploy to Vercel
 
-Import this project from its Git repository in Vercel and deploy it with the Vite defaults (`npm run build`, output directory `dist`). The included rewrite lets the `/admin` route load directly.
+Import this project from its Git repository in Vercel and deploy it with the Vite defaults (`npm run build`, output directory `dist`). The included SPA rewrite lets `/admin` and other client-side routes load directly.
 
 ## Menu storage
 
